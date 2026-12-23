@@ -63,9 +63,9 @@ If you're running n8n in production and have a pattern that's saved you from a r
 
 ## About
 
-I'm Olawale Emmanuel Olaonipekun, an AI Automation Engineer based in Lagos, Nigeria. I build and operate production workflow systems — most of them powered by n8n.
+I'm Olawale Emmanuel Olaonipekun, the engineer behind Laoni, based in Nigeria. I build and operate production workflow systems — most of them powered by n8n.
 
-[Portfolio](https://olawaleemmanuel09.github.io/) · [LinkedIn](https://www.linkedin.com/in/olawale-olaonipekun-0505303b4) · [Email](mailto:olawaleemmanuel100@gmail.com)
+[Laoni — professional portfolio](https://laoni.ng/) · [LinkedIn](https://www.linkedin.com/in/olawale-olaonipekun-0505303b4) · [Email](mailto:olawaleemmanuel100@gmail.com)
 
 ---
 
