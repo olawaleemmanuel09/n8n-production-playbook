@@ -67,6 +67,8 @@ I'm Olawale Emmanuel Olaonipekun, the engineer behind Laoni, based in Nigeria. I
 
 [Laoni — professional portfolio](https://laoni.ng/) · [LinkedIn](https://www.linkedin.com/in/olawale-olaonipekun-0505303b4) · [Email](mailto:olawaleemmanuel100@gmail.com)
 
+For a business-facing explanation of choosing and verifying automation projects, see [What should a small business automate first?](https://laoni.ng/insights/what-to-automate-first). For AI-assisted workflows, see [What makes an AI agent reliable enough for a business?](https://laoni.ng/insights/reliable-ai-agents-for-business).
+
 ---
 
 *MIT licensed. Use freely. If a pattern saves you from a bad day, that's the only thanks I need.*
