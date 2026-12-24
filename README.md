@@ -8,26 +8,32 @@ If you're operating an n8n installation that handles real money, real customer d
 
 ---
 
-## What's inside
+## Published patterns
 
 | Pattern | What it solves |
 |---|---|
 | [Snapshot-before-changes](patterns/01_snapshot_before_changes.md) | Recoverable workflow patches via DB snapshot + container restart |
-| [Nano-placeholder secrets pattern](patterns/02_nano_placeholder_secrets.md) | Setting environment variables without secrets leaking into shell history |
-| [Encrypted offsite backups](patterns/03_encrypted_backups.md) | GPG AES-256 backups with verified decryption |
-| [Error trigger workflow](patterns/04_error_trigger_workflow.md) | 10-second Telegram alerts on any workflow failure |
-| [Webhook signature verification](patterns/05_webhook_signature_verification.md) | HMAC-SHA512 verification, idempotency, and amount validation |
-| [Payment audit log](patterns/06_payment_audit_log.md) | Write-once forensic trail per payment event |
-| [Daily reconciliation](patterns/07_daily_reconciliation.md) | Nightly cross-check against payment provider, with alerting |
-| [Read upstream before patching](patterns/08_read_upstream_first.md) | The hard-earned rule that prevents 5-iteration debugging cycles |
-| [Credential rotation across caching layers](patterns/09_credential_rotation.md) | Why "rotate the key" is never a single change |
-| [Silent failure detection](patterns/10_silent_failure_detection.md) | Why `onError: continueRegularOutput` on money paths is a trap |
+| [Webhook verification and duplicate-safe processing](patterns/05_webhook_signature_verification.md) | Provider-specific signature validation, durable deduplication, reliable retries and reconciliation |
+
+
+### Planned documentation
+
+The following topics are on the documentation roadmap, not published guides yet:
+
+- Nano-placeholder secrets pattern
+- Encrypted offsite backups
+- Error trigger workflow
+- Payment audit log
+- Daily reconciliation
+- Read upstream before patching
+- Credential rotation across caching layers
+- Silent failure detection
 
 ---
 
 ## Why these patterns
 
-These aren't theoretical. Every pattern in this repo was learned by paying for it in production:
+These aren't theoretical. The playbook is informed by production lessons. Reference designs are not claims of a tested deployment:
 
 - **Silent failure** taught by a real customer who paid for an order the kitchen never received
 - **Credential rotation** taught by a service key that broke three caching layers after deletion
@@ -41,7 +47,7 @@ The "playbook" is the set of habits I'd want any engineer inheriting one of my s
 
 ## How to use this repo
 
-1. **Read the pattern that matches your current problem.** Each one is 2-5 pages with example code, the failure mode it addresses, and the verification steps.
+1. **Read the pattern that matches your current problem.** Start with a published pattern and review its prerequisites, examples and verification steps. New reference designs are labelled as such.
 2. **Adapt, don't copy-paste.** Every example is sanitized and generic. You'll need to substitute your own workflow IDs, sheet IDs, and service-specific details.
 3. **Verify after applying.** Each pattern includes a verification step. Don't skip them. The whole point of the playbook is that "I think I applied it" isn't the same as "I verified it worked."
 
